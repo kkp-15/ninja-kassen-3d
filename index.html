@@ -182,6 +182,14 @@ details p{font-size:15px;margin-top:6px;color:var(--soft)}
 </div>
 </aside>
 <p class="note">楽天ブックスは店舗特典の扇子（竹骨）つき、Amazonはデジタル壁紙つきです。値段はお店で変わります。</p>
+<aside class="k-aff" data-zone="hishou_sw2body" id="sw2Body">
+<p class="k-aff-h"><span class="k-aff-pr">PR</span>Switch 2 本体がまだの人に</p>
+<div class="k-aff-item">
+<a class="k-aff-img" href="https://hb.afl.rakuten.co.jp/hgc/11008fdf.72a391c0.11008fe0.307a7b09/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18210481%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18210481%2F" target="_blank" rel="nofollow sponsored noopener" data-store="rakuten" data-item="sw2_body"><img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3024/4902370553024_1_3.jpg?_ex=200x200" width="112" height="112" loading="lazy" alt="Nintendo Switch 2（日本語・国内専用）"></a>
+<div class="k-aff-txt"><b>Nintendo Switch 2（日本語・国内専用）</b><span class="k-aff-desc">Switch 2版で遊ぶのに必要な本体。楽天ブックスで59,979円（税込）。品切れの日もあります（2026年12月16日に確認）。</span>
+<div class="k-aff-btns"><a class="k-aff-rakuten" href="https://hb.afl.rakuten.co.jp/hgc/11008fdf.72a391c0.11008fe0.307a7b09/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18210481%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18210481%2F" target="_blank" rel="nofollow sponsored noopener" data-store="rakuten" data-item="sw2_body">楽天で在庫を見る</a><a class="k-aff-amazon" href="https://www.amazon.co.jp/s?k=Nintendo+Switch+2+%E6%9C%AC%E4%BD%93+%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%BB%E5%9B%BD%E5%86%85%E5%B0%82%E7%94%A8&amp;tag=kkp15-22" target="_blank" rel="nofollow sponsored noopener" data-store="amazon" data-item="sw2_body">Amazonで見る</a></div></div>
+</div>
+</aside>
 </div>
 
 <h2>どの版を買う？違いは中身だけ</h2>
@@ -254,7 +262,8 @@ function draw(){var d=D[E+'_'+P];
  $('pkName').textContent=d.name;$('pkDesc').textContent=NOTE[E];
  $('pkPic').src=d.img;$('pkPic').alt=d.name+'のパッケージ';
  $('pkImg').href=$('pkRk').href=d.rk;$('pkAm').href=d.amz;
- ['pkImg','pkRk','pkAm'].forEach(function(i){$(i).dataset.item=E+'_'+P});}
+ ['pkImg','pkRk','pkAm'].forEach(function(i){$(i).dataset.item=E+'_'+P});
+ $('sw2Body').hidden=(P!=='sw2');}
 function seg(id,set){$(id).addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
  [].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',String(x===b))});set(b.dataset.v);draw();});}
 seg('segP',function(v){P=v});seg('segE',function(v){E=v});draw();
