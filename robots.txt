@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kassen-3d.kkpwebninja.com/sitemap.xml
